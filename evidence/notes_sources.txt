@@ -1,0 +1,2 @@
+user.txt source: C:\Users\fred.green\Desktop\user.txt on 10.1.34.97, read over WinRM as WIN-0MTGMLVOBBO\fred.green (password 7ERRI9Q0YEfvJYF from KeePass DB).
+Note: the live value returned was literally {user_flag} (placeholder-looking), not a 32-char HTB flag.

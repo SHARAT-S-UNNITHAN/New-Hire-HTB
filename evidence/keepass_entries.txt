@@ -1,0 +1,7 @@
+Master password: princess
+group=General title='Meta-Info' user='SYSTEM' pass='' url='$' comment='Simple UI State'
+group=General title='Meta-Info' user='SYSTEM' pass='' url='$' comment='Default User Name'
+group=General title='Meta-Info' user='SYSTEM' pass='' url='$' comment='Database Color'
+group=Windows title='Fred Green' user='' pass='7ERRI9Q0YEfvJYF' url='' comment=''
+group=Windows title='' user='testaccount' pass='noodlebooger90000' url='' comment=''
+group=Windows title='' user='legacyadmin' pass='hrCrazh5zKagLPQiD6wM' url='' comment=''

@@ -1,0 +1,2 @@
+SMB                      10.1.34.97      445    WIN-0MTGMLVOBBO  [*] Windows Server 2022 Build 20348 x64 (name:WIN-0MTGMLVOBBO) (domain:WIN-0MTGMLVOBBO) (signing:True) (SMBv1:None)
+SMB                      10.1.34.97      445    WIN-0MTGMLVOBBO  [+] WIN-0MTGMLVOBBO\sysadmin:RRxcgEJSpZPnQAR90 

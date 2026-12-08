@@ -1,0 +1,396 @@
+=== services with sysadmin or unquoted spaced path ===
+NAME=AJRouter USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=AppIDSvc USER=NT Authority\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=Appinfo USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=AppMgmt USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=AppReadiness USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k AppReadiness -p
+NAME=AppXSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k wsappx -p
+NAME=AudioEndpointBuilder USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=Audiosrv USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=AxInstSV USER=LocalSystem START=4 IMAGE=C:\Windows\system32\svchost.exe -k AxInstSVGroup
+NAME=BFE USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p
+NAME=BITS USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=BrokerInfrastructure USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=bthserv USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=camsvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k appmodel -p
+NAME=CaptureService USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=cbdhsvc USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k ClipboardSvcGroup -p
+NAME=CDPSvc USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=CDPUserSvc USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+NAME=CertPropSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs
+NAME=ClipSVC USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k wsappx -p
+NAME=COMSysApp USER=LocalSystem START=3 IMAGE=C:\Windows\system32\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}
+NAME=ConsentUxUserSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k DevicesFlow
+NAME=CoreMessagingRegistrar USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork -p
+NAME=CryptSvc USER=NT Authority\NetworkService START=2 IMAGE=C:\Windows\system32\svchost.exe -k NetworkService -p
+NAME=CscService USER=LocalSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=DcomLaunch USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=defragsvc USER=localSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k defragsvc
+NAME=DeviceAssociationBrokerSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k DevicesFlow -p
+NAME=DeviceAssociationService USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=DeviceInstall USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=DevicePickerUserSvc USER=LocalSystem START=4 IMAGE=C:\Windows\system32\svchost.exe -k DevicesFlow
+NAME=DevicesFlowUserSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k DevicesFlow
+NAME=DevQueryBroker USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=Dhcp USER=NT Authority\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=DiagTrack USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k utcsvc -p
+NAME=DispBrokerDesktopSvc USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=DmEnrollmentSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=dmwappushservice USER=LocalSystem START=4 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=Dnscache USER=NT AUTHORITY\NetworkService START=2 IMAGE=C:\Windows\system32\svchost.exe -k NetworkService -p
+NAME=DoSvc USER=NT Authority\NetworkService START=3 IMAGE=C:\Windows\System32\svchost.exe -k NetworkService -p
+NAME=dot3svc USER=localSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=DPS USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNoNetwork -p
+NAME=DsmSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=DsSvc USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=EapHost USER=localSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=embeddedmode USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=EntAppSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k appmodel -p
+NAME=EventLog USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=EventSystem USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=fdPHost USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=FDResPub USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p
+NAME=FontCache USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=FrameServer USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k Camera
+NAME=FrameServerMonitor USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k CameraMonitor
+NAME=gpsvc USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=GraphicsPerfSvc USER=LocalSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k GraphicsPerfSvcGroup
+NAME=hidserv USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=HvHost USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=IKEEXT USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=InstallService USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=iphlpsvc USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k NetSvcs -p
+NAME=KPSSVC USER=NT AUTHORITY\NetworkService START=3 IMAGE=C:\Windows\system32\svchost.exe -k KpsSvcGroup
+NAME=KtmRm USER=NT AUTHORITY\NetworkService START=3 IMAGE=C:\Windows\System32\svchost.exe -k NetworkServiceAndNoImpersonation -p
+NAME=LanmanServer USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k smbsvcs
+NAME=LanmanWorkstation USER=NT AUTHORITY\NetworkService START=2 IMAGE=C:\Windows\System32\svchost.exe -k NetworkService -p
+NAME=lfsvc USER=LocalSystem START=4 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=LicenseManager USER=NT Authority\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalService -p
+NAME=lltdsvc USER=NT AUTHORITY\LocalService START=4 IMAGE=C:\Windows\System32\svchost.exe -k LocalService -p
+NAME=lmhosts USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=LSM USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=MapsBroker USER=NT AUTHORITY\NetworkService START=4 IMAGE=C:\Windows\System32\svchost.exe -k NetworkService -p
+NAME=McpManagementService USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k McpManagementServiceGroup
+NAME=mpssvc USER=NT Authority\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p
+NAME=MSiSCSI USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=msiserver USER=LocalSystem START=3 IMAGE=C:\Windows\system32\msiexec.exe /V
+NAME=NcaSvc USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k NetSvcs -p
+NAME=NcbService USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=Netman USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=netprofm USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalService -p
+NAME=NetSetupSvc USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=NgcCtnrSvc USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=NgcSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=NlaSvc USER=NT AUTHORITY\NetworkService START=2 IMAGE=C:\Windows\System32\svchost.exe -k NetworkService -p
+NAME=nsi USER=NT Authority\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=PcaSvc USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=PimIndexMaintenanceSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+NAME=pla USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNoNetwork -p
+NAME=PlugPlay USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=PolicyAgent USER=NT Authority\NetworkService START=3 IMAGE=C:\Windows\system32\svchost.exe -k NetworkServiceNetworkRestricted -p
+NAME=Power USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=PrintNotify USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k print
+NAME=PrintWorkflowUserSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k PrintWorkflow
+NAME=ProfSvc USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=PushToInstall USER=LocalSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=QWAVE USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p
+NAME=RasAuto USER=localSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=RasMan USER=localSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs
+NAME=RemoteAccess USER=localSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs
+NAME=RemoteRegistry USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k localService -p
+NAME=RmSvc USER=NT AUTHORITY\LocalService START=4 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted
+NAME=RpcEptMapper USER=NT AUTHORITY\NetworkService START=2 IMAGE=C:\Windows\system32\svchost.exe -k RPCSS -p
+NAME=RpcSs USER=NT AUTHORITY\NetworkService START=2 IMAGE=C:\Windows\system32\svchost.exe -k rpcss -p
+NAME=sacsvr USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=SCardSvr USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation
+NAME=ScDeviceEnum USER=LocalSystem START=4 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted
+NAME=Schedule USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=SCPolicySvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs
+NAME=seclogon USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=SEMgrSvc USER=NT AUTHORITY\LocalService START=4 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=SENS USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=SensorService USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=SensrSvc USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p
+NAME=SessionEnv USER=localSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=SharedAccess USER=LocalSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=ShellHWDetection USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=shpamsvc USER=LocalSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=smphost USER=NT AUTHORITY\NetworkService START=3 IMAGE=C:\Windows\System32\svchost.exe -k smphost
+NAME=SSDPSRV USER=NT AUTHORITY\LocalService START=4 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p
+NAME=SstpSvc USER=NT Authority\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=StateRepository USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k appmodel -p
+NAME=StiSvc USER=NT Authority\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k imgsvc
+NAME=StorSvc USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=svsvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=swprv USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k swprv
+NAME=SysMain USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=SystemEventsBroker USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k DcomLaunch -p
+NAME=TabletInputService USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=tapisrv USER=NT AUTHORITY\NetworkService START=3 IMAGE=C:\Windows\System32\svchost.exe -k NetworkService -p
+NAME=TermService USER=NT Authority\NetworkService START=3 IMAGE=C:\Windows\System32\svchost.exe -k termsvcs
+NAME=Themes USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=TimeBrokerSvc USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=TokenBroker USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=TrkWks USER=LocalSystem START=2 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=tzautoupdate USER=NT AUTHORITY\LocalService START=4 IMAGE=C:\Windows\system32\svchost.exe -k LocalService -p
+NAME=UALSVC USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=UdkUserSvc USER= START=3 IMAGE=C:\Windows\system32\svchost.exe -k UdkSvcGroup
+NAME=UmRdpService USER=localSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=UnistoreSvc USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k UnistackSvcGroup
+NAME=upnphost USER=NT AUTHORITY\LocalService START=4 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p
+NAME=UserDataSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+NAME=UserManager USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=UsoSvc USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=vmicguestinterface USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=vmicheartbeat USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k ICService -p
+NAME=vmickvpexchange USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=vmicshutdown USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=vmictimesync USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=vmicvmsession USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=vmicvss USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=vmvss USER=LocalSystem START=3 IMAGE=C:\Windows\system32\dllhost.exe /Processid:{08F74E3B-5F9F-468B-95C2-C726269CFFD7}
+NAME=W32Time USER=NT AUTHORITY\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalService
+NAME=WaaSMedicSvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k wusvcs -p
+NAME=WalletService USER=LocalSystem START=4 IMAGE=C:\Windows\System32\svchost.exe -k appmodel -p
+NAME=WarpJITSvc USER=NT Authority\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted
+NAME=WbioSrvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k WbioSvcGroup
+NAME=Wcmsvc USER=NT Authority\LocalService START=2 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=WdiServiceHost USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalService -p
+NAME=WdiSystemHost USER=LocalSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=Wecsvc USER=NT AUTHORITY\NetworkService START=3 IMAGE=C:\Windows\system32\svchost.exe -k NetworkService -p
+NAME=WEPHOSTSVC USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k WepHostSvcGroup
+NAME=wercplsupport USER=localSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k netsvcs -p
+NAME=WerSvc USER=localSystem START=3 IMAGE=C:\Windows\System32\svchost.exe -k WerSvcGroup
+NAME=WiaRpc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p
+NAME=WinHttpAutoProxySvc USER=NT AUTHORITY\LocalService START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+NAME=Winmgmt USER=localSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=WinRM USER=NT AUTHORITY\NetworkService START=2 IMAGE=C:\Windows\System32\svchost.exe -k NetworkService -p
+NAME=wisvc USER=LocalSystem START=4 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=wlidsvc USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=WPDBusEnum USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted
+NAME=WpnService USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+NAME=WpnUserService USER=LocalSystem START=2 IMAGE=C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+NAME=WSearch USER=LocalSystem START=4 IMAGE=C:\Windows\system32\SearchIndexer.exe /Embedding
+NAME=wuauserv USER=LocalSystem START=3 IMAGE=C:\Windows\system32\svchost.exe -k netsvcs -p
+=== service accounts ===
+AJRouter : NT AUTHORITY\LocalService
+ALG : NT AUTHORITY\LocalService
+Amazon EC2Launch : LocalSystem
+AmazonSSMAgent : LocalSystem
+AppIDSvc : NT Authority\LocalService
+Appinfo : LocalSystem
+AppMgmt : LocalSystem
+AppReadiness : LocalSystem
+AppVClient : LocalSystem
+AppXSvc : LocalSystem
+AudioEndpointBuilder : LocalSystem
+Audiosrv : NT AUTHORITY\LocalService
+AWSLiteAgent : LocalSystem
+AxInstSV : LocalSystem
+BFE : NT AUTHORITY\LocalService
+BITS : LocalSystem
+BrokerInfrastructure : LocalSystem
+bthserv : NT AUTHORITY\LocalService
+camsvc : LocalSystem
+CaptureService : NT AUTHORITY\LocalService
+cbdhsvc : LocalSystem
+CDPSvc : NT AUTHORITY\LocalService
+CDPUserSvc : LocalSystem
+CertPropSvc : LocalSystem
+ClipSVC : LocalSystem
+COMSysApp : LocalSystem
+ConsentUxUserSvc : LocalSystem
+CoreMessagingRegistrar : NT AUTHORITY\LocalService
+CryptSvc : NT Authority\NetworkService
+CscService : LocalSystem
+DcomLaunch : LocalSystem
+defragsvc : localSystem
+DeviceAssociationBrokerSvc : LocalSystem
+DeviceAssociationService : LocalSystem
+DeviceInstall : LocalSystem
+DevicePickerUserSvc : LocalSystem
+DevicesFlowUserSvc : LocalSystem
+DevQueryBroker : LocalSystem
+Dhcp : NT Authority\LocalService
+diagnosticshub.standardcollector.service : LocalSystem
+DiagTrack : LocalSystem
+DispBrokerDesktopSvc : NT AUTHORITY\LocalService
+DmEnrollmentSvc : LocalSystem
+dmwappushservice : LocalSystem
+Dnscache : NT AUTHORITY\NetworkService
+DoSvc : NT Authority\NetworkService
+dot3svc : localSystem
+DPS : NT AUTHORITY\LocalService
+DsmSvc : LocalSystem
+DsSvc : LocalSystem
+EapHost : localSystem
+edgeupdate : LocalSystem
+edgeupdatem : LocalSystem
+EFS : LocalSystem
+embeddedmode : LocalSystem
+EntAppSvc : LocalSystem
+EventLog : NT AUTHORITY\LocalService
+EventSystem : NT AUTHORITY\LocalService
+fdPHost : NT AUTHORITY\LocalService
+FDResPub : NT AUTHORITY\LocalService
+FontCache : NT AUTHORITY\LocalService
+FrameServer : NT AUTHORITY\LocalService
+FrameServerMonitor : LocalSystem
+gpsvc : LocalSystem
+GraphicsPerfSvc : LocalSystem
+hidserv : LocalSystem
+HvHost : LocalSystem
+IKEEXT : LocalSystem
+InstallService : LocalSystem
+iphlpsvc : LocalSystem
+KeyIso : LocalSystem
+KPSSVC : NT AUTHORITY\NetworkService
+KtmRm : NT AUTHORITY\NetworkService
+LanmanServer : LocalSystem
+LanmanWorkstation : NT AUTHORITY\NetworkService
+lfsvc : LocalSystem
+LicenseManager : NT Authority\LocalService
+lltdsvc : NT AUTHORITY\LocalService
+lmhosts : NT AUTHORITY\LocalService
+LSM : LocalSystem
+MapsBroker : NT AUTHORITY\NetworkService
+McpManagementService : LocalSystem
+MDCoreSvc : LocalSystem
+MicrosoftEdgeElevationService : LocalSystem
+mpssvc : NT Authority\LocalService
+MSDTC : NT AUTHORITY\NetworkService
+MSiSCSI : LocalSystem
+msiserver : LocalSystem
+MSSQL$SQLEXPRESS : .\sysadmin
+MSSQLFDLauncher$SQLEXPRESS : NT Service\MSSQLFDLauncher$SQLEXPRESS
+NcaSvc : LocalSystem
+NcbService : LocalSystem
+Netlogon : LocalSystem
+Netman : LocalSystem
+netprofm : NT AUTHORITY\LocalService
+NetSetupSvc : LocalSystem
+NetTcpPortSharing : NT AUTHORITY\LocalService
+NgcCtnrSvc : NT AUTHORITY\LocalService
+NgcSvc : LocalSystem
+NlaSvc : NT AUTHORITY\NetworkService
+nsi : NT Authority\LocalService
+PcaSvc : LocalSystem
+PerfHost : NT AUTHORITY\LocalService
+PimIndexMaintenanceSvc : LocalSystem
+pla : NT AUTHORITY\LocalService
+PlugPlay : LocalSystem
+PolicyAgent : NT Authority\NetworkService
+Power : LocalSystem
+PrintNotify : LocalSystem
+PrintWorkflowUserSvc : LocalSystem
+ProfSvc : LocalSystem
+PsShutdownSvc : LocalSystem
+PushToInstall : LocalSystem
+QWAVE : NT AUTHORITY\LocalService
+RasAuto : localSystem
+RasMan : localSystem
+RemoteAccess : localSystem
+RemoteRegistry : NT AUTHORITY\LocalService
+RmSvc : NT AUTHORITY\LocalService
+RpcEptMapper : NT AUTHORITY\NetworkService
+RpcLocator : NT AUTHORITY\NetworkService
+RpcSs : NT AUTHORITY\NetworkService
+RSoPProv : LocalSystem
+sacsvr : LocalSystem
+SamSs : LocalSystem
+SCardSvr : NT AUTHORITY\LocalService
+ScDeviceEnum : LocalSystem
+Schedule : LocalSystem
+SCPolicySvc : LocalSystem
+seclogon : LocalSystem
+SecurityHealthService : LocalSystem
+SEMgrSvc : NT AUTHORITY\LocalService
+SENS : LocalSystem
+Sense : LocalSystem
+SensorDataService : LocalSystem
+SensorService : LocalSystem
+SensrSvc : NT AUTHORITY\LocalService
+SessionEnv : localSystem
+SgrmBroker : LocalSystem
+SharedAccess : LocalSystem
+ShellHWDetection : LocalSystem
+shpamsvc : LocalSystem
+smphost : NT AUTHORITY\NetworkService
+SNMPTRAP : NT AUTHORITY\LocalService
+Spooler : LocalSystem
+sppsvc : NT AUTHORITY\NetworkService
+SQLAgent$SQLEXPRESS : LocalSystem
+SQLBrowser : NT AUTHORITY\LOCALSERVICE
+SQLTELEMETRY$SQLEXPRESS : NT Service\SQLTELEMETRY$SQLEXPRESS
+SQLWriter : LocalSystem
+SSDPSRV : NT AUTHORITY\LocalService
+ssh-agent : LocalSystem
+SstpSvc : NT Authority\LocalService
+StateRepository : LocalSystem
+StiSvc : NT Authority\LocalService
+StorSvc : LocalSystem
+svsvc : LocalSystem
+swprv : LocalSystem
+SysMain : LocalSystem
+SystemEventsBroker : LocalSystem
+TabletInputService : LocalSystem
+tapisrv : NT AUTHORITY\NetworkService
+TermService : NT Authority\NetworkService
+Themes : LocalSystem
+TieringEngineService : localSystem
+TimeBrokerSvc : NT AUTHORITY\LocalService
+TokenBroker : LocalSystem
+TrkWks : LocalSystem
+TrustedInstaller : localSystem
+tzautoupdate : NT AUTHORITY\LocalService
+UALSVC : LocalSystem
+UevAgentService : LocalSystem
+UmRdpService : localSystem
+UnistoreSvc : LocalSystem
+upnphost : NT AUTHORITY\LocalService
+UserDataSvc : LocalSystem
+UserManager : LocalSystem
+UsoSvc : LocalSystem
+VaultSvc : LocalSystem
+vds : LocalSystem
+VGAuthService : LocalSystem
+vm3dservice : LocalSystem
+vmicguestinterface : LocalSystem
+vmicheartbeat : LocalSystem
+vmickvpexchange : LocalSystem
+vmicshutdown : LocalSystem
+vmictimesync : NT AUTHORITY\LocalService
+vmicvmsession : LocalSystem
+vmicvss : LocalSystem
+VMTools : LocalSystem
+vmvss : LocalSystem
+VSS : LocalSystem
+W32Time : NT AUTHORITY\LocalService
+WaaSMedicSvc : LocalSystem
+WalletService : LocalSystem
+WarpJITSvc : NT Authority\LocalService
+WbioSrvc : LocalSystem
+Wcmsvc : NT Authority\LocalService
+WdiServiceHost : NT AUTHORITY\LocalService
+WdiSystemHost : LocalSystem
+WdNisSvc : NT AUTHORITY\LocalService
+Wecsvc : NT AUTHORITY\NetworkService
+WEPHOSTSVC : NT AUTHORITY\LocalService
+wercplsupport : localSystem
+WerSvc : localSystem
+WiaRpc : LocalSystem
+WinDefend : LocalSystem
+WinHttpAutoProxySvc : NT AUTHORITY\LocalService
+Winmgmt : localSystem
+WinRM : NT AUTHORITY\NetworkService
+wisvc : LocalSystem
+wlidsvc : LocalSystem
+WLMS : LocalSystem
+wmiApSrv : localSystem
+WMPNetworkSvc : NT AUTHORITY\NetworkService
+WPDBusEnum : LocalSystem
+WpnService : LocalSystem
+WpnUserService : LocalSystem
+WSearch : LocalSystem
+wuauserv : LocalSystem
+WUDFRd : \Driver\WudfRd

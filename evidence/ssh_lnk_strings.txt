@@ -1,0 +1,32 @@
+=== ssh.lnk file type ===
+ssh.lnk: MS Windows shortcut, Item id list present, Points to a file or directory, Has Relative path, Has Working directory, Has command line arguments, Unicoded, MachineID win-0mtgmlvobbo, EnableTargetMetadata KnownFolderID 1AC14E77-02E7-4E5D-B744-2EB1AE5198B7, Archive, ctime=Sat May  8 04:06:34 2021, atime=Sat May  8 04:06:34 2021, mtime=Fri May  7 09:47:00 2021, length=946176, window=normal, IDListSize 0x018b, Root folder "20D04FE0-3AEA-1069-A2D8-08002B30309D", Volume "C:\", LocalBasePath "C:\Windows\System32\OpenSSH\ssh.exe"
+
+=== strings -e l (UTF-16LE) ===
+Windows
+System32
+OpenSSH
+ssh.exe
+)..\..\..\Windows\System32\OpenSSH\ssh.exe
+C:\Windows\System32\OpenSSH#admin@10.0.0.1 -p RRxcgEJSpZPnQAR90
+OpenSSH (C:\Windows\System32)
+S-1-5-21-2387301235-874641830-263055908-500
+ssh.exe
+Application
+C:\Windows\System32\OpenSSH\ssh.exe
+
+=== strings (ASCII) ===
+/C:\
+Windows
+System32
+OpenSSH
+R z 
+ssh.exe
+C:\Windows\System32\OpenSSH\ssh.exe
+win-0mtgmlvobbo
+1SPS
+sf"M
+1SPS
+1SPS0
+1SPS
+jc(=
+1SPS
