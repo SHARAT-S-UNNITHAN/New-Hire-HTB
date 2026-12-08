@@ -1,0 +1,38 @@
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  [*] Windows Server 2022 Build 20348 (name:WIN-0MTGMLVOBBO) (domain:WIN-0MTGMLVOBBO) 
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  [+] WIN-0MTGMLVOBBO\sysadmin:RRxcgEJSpZPnQAR90 (Pwn3d!)
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  [-] Execute command failed, current user: 'WIN-0MTGMLVOBBO\sysadmin' has no 'Invoke' rights to execute command (shell type: cmd)
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  [+] Executed command (shell type: powershell)
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  win-0mtgmlvobbo\sysadmin
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  PRIVILEGES INFORMATION
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  ----------------------
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Privilege Name                Description                    State
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  ============================= ============================== =======
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  SeChangeNotifyPrivilege       Bypass traverse checking       Enabled
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  SeIncreaseWorkingSetPrivilege Increase a process working set Enabled
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  User name                    sysadmin
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Full Name
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Comment
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  User's comment
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Country/region code          000 (System Default)
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Account active               Yes
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Account expires              Never
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Password last set            5/22/2026 7:26:13 AM
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Password expires             Never
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Password changeable          5/22/2026 7:26:13 AM
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Password required            Yes
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  User may change password     Yes
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Workstations allowed         All
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Logon script
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  User profile
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Home directory
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Last logon                   12/8/2026 1:01:34 AM
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Logon hours allowed          All
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Local Group Memberships      *Remote Management Use*Users
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  Global Group memberships     *None
+WINRM                    10.1.34.97      5985   WIN-0MTGMLVOBBO  The command completed successfully.
