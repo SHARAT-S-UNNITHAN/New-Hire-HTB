@@ -1,0 +1,48 @@
+New Hire (10.1.34.97) - Answers
+================================================================
+
+Q: What is the password of the sysadmin user?
+A: RRxcgEJSpZPnQAR90
+
+Source:
+  The local Windows account "sysadmin" (the account that runs
+  MSSQL$SQLEXPRESS) had a shortcut in its Documents folder:
+      C:\Users\sysadmin.WIN-0MTGMLVOBBO\Documents\ssh.lnk
+  The shortcut's arguments contain:
+      ssh admin@10.0.0.1 -p RRxcgEJSpZPnQAR90
+  The value "-p RRxcgEJSpZPnQAR90" is the password.
+
+How it was reached:
+  1. Anonymous SMB read on HR -> employees.eml leaked temp password
+     MegaCorp2026! and New_Employees.pdf leaked new-hire names.
+  2. Sprayed the temp password -> tim.torner (real account).
+  3. tim.torner can read the IT share -> downloaded Database.kdb.
+  4. Cracked KeePass master password ("princess") -> fred.green :
+     7ERRI9Q0YEfvJYF, plus two decoys.
+  5. fred.green has WinRM. On the box, MSSQL$SQLEXPRESS listens on
+     127.0.0.1:1433 and runs as .\sysadmin.
+  6. In SQL, fred.green has IMPERSONATE on the "sa" login. Using
+     EXECUTE AS LOGIN='sa' and enabling xp_cmdshell gave command
+     execution as WIN-0MTGMLVOBBO\sysadmin.
+  7. Read sysadmin's Documents\ssh.lnk via xp_cmdshell, base64-decoded it
+     locally, and extracted the -p argument.
+
+Validation (live):
+  SMB   : [+] WIN-0MTGMLVOBBO\sysadmin:RRxcgEJSpZPnQAR90
+  WinRM : [+] WIN-0MTGMLVOBBO\sysadmin:RRxcgEJSpZPnQAR90 (Pwn3d!)
+  The built-in Administrator account also accepts the same password.
+  Evidence: evidence/sysadmin_valid_smb.txt,
+            evidence/sysadmin_valid_winrm.txt,
+            evidence/ssh.lnk, evidence/ssh_lnk_strings.txt
+
+Note: fred.green's password (7ERRI9Q0YEfvJYF) is NOT the asked answer.
+Fred's account comment says "SysAdmin", which is a deliberate decoy; the
+question refers to the actual local account named "sysadmin".
+
+Supporting credentials recovered (not the asked answer):
+  KeePass master password : princess
+  fred.green              : 7ERRI9Q0YEfvJYF
+  testaccount (decoy)     : noodlebooger90000
+  legacyadmin (decoy)     : hrCrazh5zKagLPQiD6wM
+  tim.torner              : MegaCorp2026!
+  jose.castillo           : MegaCorp2026!
